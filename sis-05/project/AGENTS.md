@@ -71,3 +71,11 @@ Before finishing any task:
 - Run the relevant tests.
 - Report any remaining problems.
 - Wait for human approval before committing or pushing.
+
+## Forbidden Actions
+
+- Never expose, store, or commit secrets, passwords, API keys, or tokens.
+- Never perform production deployments.
+- Never run destructive commands that delete or overwrite project data without explicit approval.
+- Never add new dependencies without human approval.
+- Never commit or push changes without human approval.
