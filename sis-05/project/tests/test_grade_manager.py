@@ -1,0 +1,28 @@
+
+import unittest
+
+from main import add_student, calculate_average
+
+
+class TestGradeManager(unittest.TestCase):
+
+    def test_calculate_average(self):
+        grades = [80, 90, 100]
+
+        result = calculate_average(grades)
+
+        self.assertEqual(result, 90)
+
+    def test_add_student(self):
+        students = {}
+
+        result = add_student(
+            students, 1, "Alex", [80, 90]
+        )
+
+        self.assertEqual(result["name"], "Alex")
+        self.assertEqual(result["grades"], [80, 90])
+
+
+if __name__ == "__main__":
+    unittest.main()
