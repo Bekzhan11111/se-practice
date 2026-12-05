@@ -26,3 +26,15 @@ class TestGradeManager(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_empty_grades(self):
+    with self.assertRaises(ValueError):
+        calculate_average([])
+
+    def test_duplicate_student_id(self):
+    students = {}
+
+    add_student(students, 1, "Alex", [80, 90])
+
+    with self.assertRaises(ValueError):
+        add_student(students, 1, "John", [70, 80])

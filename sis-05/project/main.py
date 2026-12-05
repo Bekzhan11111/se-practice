@@ -1,13 +1,19 @@
 
 def add_student(students, student_id, name, grades):
+    if student_id in students:
+        raise ValueError("Student ID already exists")
+
     students[student_id] = {
         "name": name,
         "grades": grades
     }
+
     return students[student_id]
 
-
 def calculate_average(grades):
+    if not grades:
+        raise ValueError("Grades list cannot be empty")
+
     return sum(grades) / len(grades)
 
 
