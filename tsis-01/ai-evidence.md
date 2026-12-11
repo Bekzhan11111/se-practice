@@ -11,16 +11,18 @@ AI-assisted draft included a semantic one-page structure, responsive CSS, a thre
 ## Human review and changes
 
 - Kept project descriptions limited to coursework and practice.
-- Did not add student ID, address, phone number, grades, private documents or credentials.
+- Did not add student ID, home address, phone number, grades, private documents or credentials.
 - Used a text-only abstract code illustration instead of another person's photo.
-- Added automated structural/privacy checks in `tests/test_site.py`.
-- Deployment status is not claimed until the actual public HTTPS URL is checked.
-
-## Evidence to add
-
-Add genuine screenshots or terminal output after running the local site and instructor validators. Do not create screenshots or test results that were not actually produced.
-
+- Added automated structural and privacy checks in `tests/test_site.py`.
+- Checked the public HTTPS website in Chrome.
+- Tested all three language options manually.
+- Checked the responsive layout at a smaller screen width.
+- Confirmed that CSS and JavaScript assets returned HTTP 200 in the Network tab.
+- Ran the local automated test suite: 31 tests passed.
+- Instructor validation scripts were not available in the repository, so those checks remain pending.
 
 ## User-requested profile update
 
-The profile was revised with the details supplied by the site owner: Рахманбек Бекжан (displayed as Rakhmanbek Bekzhan in English), birth year 2007, Information Systems, interests in football, table tennis and horse riding, and a future goal of becoming an analyst. The contact section now links to GitHub username `Bekzhan11111` and `b_rakhmanbek@kbtu.kz`. The page keeps the existing projects, skills, theme toggle, three-language selector and responsive layout.
+The profile was updated using the details supplied by the site owner: Rakhmanbek Bekzhan, birth year 2007, Information Systems, interests in football, table tennis and horse riding, and a future goal of becoming an analyst.
+
+The contact section links to GitHub username `Bekzhan11111` and the supplied university email address. The page also includes the existing projects, skills, theme toggle, three-language selector and responsive layout.
