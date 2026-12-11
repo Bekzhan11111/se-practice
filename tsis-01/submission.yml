@@ -1,0 +1,18 @@
+project: "TSIS 01 - Personal Website"
+branch: "tsis-01"
+folder: "tsis-01"
+public_url: "https://bekzhankzz.wuaze.com"
+https: true
+languages:
+  - "kk"
+  - "ru"
+  - "en"
+responsive: true
+tests:
+  local_test_file: "tests/test_site.py"
+  instructor_checker: "PENDING"
+  submission_validator: "PENDING"
+pull_request:
+  title: "TSIS 01 - Personal Website"
+  status: "open"
+  merged: false

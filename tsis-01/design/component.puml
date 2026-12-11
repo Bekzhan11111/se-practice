@@ -1,0 +1,13 @@
+@startuml
+skinparam componentStyle rectangle
+package "Browser" {
+  [index.html] as HTML
+  [styles.css] as CSS
+  [script.js] as JS
+  database "localStorage\n(language preference)" as STORE
+}
+HTML --> CSS : styles
+HTML --> JS : interaction
+JS --> STORE : read/write language
+JS --> HTML : update translated text
+@enduml

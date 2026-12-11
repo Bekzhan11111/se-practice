@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A student IT portfolio with projects, skills and learning goals." data-i18n-attrs="content:metaDescription">
+  <meta name="theme-color" content="#101827">
+  <title>Rakhmanbek Bekzhan | Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&subset=latin,latin-ext,cyrillic,cyrillic-ext&display=swap">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Portfolio home" data-i18n-attrs="aria-label:brandLabel"><span class="brand-mark">B.</span><span data-i18n="brand">PORTFOLIO</span></a>
+    <nav aria-label="Main navigation" data-i18n-attrs="aria-label:navLabel">
+      <a href="#about" data-i18n="navAbout">About</a>
+      <a href="#skills" data-i18n="navSkills">Skills</a>
+      <a href="#projects" data-i18n="navProjects">Projects</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+    </nav>
+    <div class="controls">
+      <label class="sr-only" for="language" data-i18n="languageLabel">Language</label>
+      <select id="language" aria-label="Select language" data-i18n-attrs="aria-label:selectLanguage">
+        <option value="en">EN</option><option value="ru">RU</option><option value="kk">KZ</option>
+      </select>
+      <button id="themeToggle" class="icon-button" type="button" aria-label="Toggle color theme" data-i18n-attrs="aria-label:themeToggle">◐</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="eyebrow">INFORMATION SYSTEMS • STUDENT • ALWAYS LEARNING</span></p>
+        <h1><span data-i18n="hello">Hello, I'm</span><br><span class="gradient-name" data-i18n="fullName">Rakhmanbek Bekzhan</span><span class="accent">.</span></h1>
+        <p class="hero-lead" data-i18n="intro">I am an Information Systems student interested in technology, software development and building useful digital products.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects" data-i18n="seeWork">Explore my work ↗</a>
+          <a class="button secondary" href="#contact" data-i18n="contactMe">Contact</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative abstract code illustration" data-i18n-attrs="aria-label:heroArtLabel">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <p class="code-muted">const developer = {</p>
+          <p><span class="code-key">focus</span>: <span class="code-string">"<span data-i18n="codeLearning">learning</span>"</span>,</p>
+          <p><span class="code-key">mindset</span>: <span class="code-string">"<span data-i18n="codeMindset">build & improve</span>"</span>,</p>
+          <p><span class="code-key">status</span>: <span class="code-string">"<span data-i18n="codeStatus">in progress</span>"</span></p>
+          <p class="code-muted">};</p>
+          <div class="cursor-line"><span></span></div>
+        </div>
+        <span class="floating-tag tag-one">{" "}HTML / CSS</span>
+        <span class="floating-tag tag-two">Python</span>
+        <span class="floating-tag tag-three" data-i18n="tagQa">QA mindset</span>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="eyebrow" data-i18n="aboutLabel">01 / ABOUT</p><h2 data-i18n="aboutTitle">A little about me</h2></div>
+      <div class="about-grid">
+        <p class="about-large" data-i18n="aboutText">I enjoy understanding how digital products work, finding ways to improve them and turning ideas into practical projects.</p>
+        <div class="about-note"><span class="note-icon">✳</span><p data-i18n="aboutNote">My current focus is strengthening my programming basics, learning software engineering practices and gaining more hands-on experience.</p></div>
+      </div>
+      <div class="profile-facts" aria-label="Profile details" data-i18n-attrs="aria-label:profileLabel">
+        <article class="fact-card"><span data-i18n="factName">NAME</span><strong data-i18n="factNameValue">Rakhmanbek Bekzhan</strong></article>
+        <article class="fact-card"><span data-i18n="factBirth">YEAR OF BIRTH</span><strong>2007</strong></article>
+        <article class="fact-card"><span data-i18n="factStudy">FIELD OF STUDY</span><strong data-i18n="factStudyValue">Information Systems</strong></article>
+        <article class="fact-card"><span data-i18n="factCareer">FUTURE CAREER</span><strong data-i18n="factCareerValue">Analyst</strong></article>
+      </div>
+      <div class="interests-block">
+        <h3 data-i18n="interestsTitle">My interests</h3>
+        <div class="interest-grid">
+          <article class="interest-card"><span>⚽</span><strong data-i18n="interestFootball">Football</strong></article>
+          <article class="interest-card"><span>🏓</span><strong data-i18n="interestTableTennis">Table tennis</strong></article>
+          <article class="interest-card"><span>🐎</span><strong data-i18n="interestHorseRiding">Horse riding</strong></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow" data-i18n="skillsLabel">02 / TOOLKIT</p><h2 data-i18n="skillsTitle">Skills I'm developing</h2></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>Python</h3><p data-i18n="pythonDesc">Programming basics, functions, data structures and testing.</p><div class="skill-line"><span style="width:68%"></span></div></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>HTML / CSS</h3><p data-i18n="webDesc">Building structured, responsive web pages.</p><div class="skill-line"><span style="width:72%"></span></div></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>JavaScript</h3><p data-i18n="jsDesc">Adding interaction and dynamic behaviour to websites.</p><div class="skill-line"><span style="width:48%"></span></div></article>
+        <article class="skill-card"><span class="skill-number">04</span><h3 data-i18n="qaTitle">Software QA</h3><p data-i18n="qaDesc">Writing test cases, checking edge cases and reporting issues.</p><div class="skill-line"><span style="width:62%"></span></div></article>
+      </div>
+      <p class="small-note" data-i18n="skillNote">Skill bars are self-estimated learning indicators, not formal proficiency scores.</p>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading"><p class="eyebrow" data-i18n="projectsLabel">03 / SELECTED WORK</p><h2 data-i18n="projectsTitle">Projects & practice</h2></div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="project-top"><span class="project-type" data-i18n="courseProject">COURSE PROJECT</span><span>↗</span></div><div class="project-symbol">⌘</div><h3 data-i18n="gymTitle">Gym Booking System</h3><p data-i18n="gymDesc">A group project concept for booking fitness classes and checking available time slots. My contribution focused on testing and suggesting improvements.</p><div class="tags"><span>Python</span><span>HTML / CSS</span><span data-i18n="tagTesting">Testing</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-type" data-i18n="practiceProject">PRACTICE PROJECT</span><span>↗</span></div><div class="project-symbol purple">▤</div><h3 data-i18n="gradeTitle">Student Grade Manager</h3><p data-i18n="gradeDesc">A small Python project for managing student marks and calculating averages, with unit tests for important cases.</p><div class="tags"><span>Python</span><span>unittest</span><span>Git</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-type" data-i18n="currentLearning">CURRENT LEARNING</span><span>↗</span></div><div class="project-symbol green">⌁</div><h3 data-i18n="portfolioTitle">Web Portfolio</h3><p data-i18n="portfolioDesc">This multilingual responsive website, created as a practical exercise in requirements, design, implementation and quality checks.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+      </div>
+      <p class="small-note" data-i18n="projectNote">These are learning and coursework projects. No commercial or production deployment is claimed.</p>
+    </section>
+
+    <section class="section goals-section">
+      <div class="section-heading"><p class="eyebrow" data-i18n="goalsLabel">04 / NEXT STEPS</p><h2 data-i18n="goalsTitle">What I'm working towards</h2></div>
+      <div class="goal-list">
+        <div><span>01</span><p data-i18n="goal1">Write cleaner code and understand core programming concepts.</p><b>↗</b></div>
+        <div><span>02</span><p data-i18n="goal2">Improve my skills in software testing and quality assurance.</p><b>↗</b></div>
+        <div><span>03</span><p data-i18n="goal3">Build more complete projects and document the process.</p><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow" data-i18n="contactLabel">05 / SAY HELLO</p>
+      <h2 data-i18n="contactTitle">Let's connect.</h2>
+      <p data-i18n="contactText">You can contact me by email or explore my code on GitHub.</p>
+      <div class="contact-links">
+        <a class="button primary" href="mailto:b_rakhmanbek@kbtu.kz"><span data-i18n="emailLabel">Email:</span> b_rakhmanbek@kbtu.kz</a>
+        <a class="button secondary" href="https://github.com/Bekzhan11111" target="_blank" rel="noopener noreferrer">GitHub: Bekzhan11111 ↗</a>
+      </div>
+      <a class="back-top-link" href="#home" data-i18n="backTop">Back to top ↑</a>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> <span data-i18n="fullName">Rakhmanbek Bekzhan</span></span><span data-i18n="footer">Designed and built as a learning project.</span><a href="#home" aria-label="Back to top" data-i18n-attrs="aria-label:backTopLabel">↑</a></footer>
+  <script src="script.js?v=2"></script>
+</body>
+</html>
