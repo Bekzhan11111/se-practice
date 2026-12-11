@@ -30,7 +30,7 @@ This project is a one-page personal IT portfolio. It introduces my learning inte
 
 The page contains my name, year of birth (2007), field of study (Information Systems), interests (football, table tennis and horse riding), career goal (analyst), GitHub username and university email address, as I chose to include these profile details. It excludes student ID, home address, phone number, grades, private documents and credentials. I understand that a public email address may receive spam. Project descriptions are framed as learning/coursework work; they do not claim commercial use or production deployment. No other person's information or photograph is included.
 
-The work is organized in small checkpoints: CP1 requirements and scope; CP2 sitemap, wireframes and UML; CP3 first website prototype; CP4 translations, tests and review; CP5 hosting, deployment verification and reflection. Each checkpoint should be committed separately after its evidence is ready.
+The work is organized in small checkpoints: CP1 requirements and scope; CP2 sitemap, wireframes and UML; CP3 first website prototype; CP4 translations, tests and review; CP5 hosting, deployment verification and reflection.The project files are organized by the five required checkpoints. The current Git history contains an initial project commit; the checkpoint history is not presented as a record of earlier work.
 
 ## 4. Design and UML
 
@@ -70,19 +70,19 @@ The repository deliverables are kept under `tsis-01/`. Keep AI usage transparent
 
 The website was developed as a static website using HTML, CSS and JavaScript. This made it possible to use free hosting without a paid server, database or build service. I selected InfinityFree because it provides free hosting and a subdomain. The website is published at https://bekzhankzz.wuaze.com and opens using HTTPS.
 
-The deployment process included preparing the website files, uploading the contents of the site directory to the hosting web root and checking the public page in a browser. The website was opened using its public HTTPS address. The page displayed correctly, and the browser did not show a certificate warning.
+For deployment, I prepared the website files and uploaded the contents of the `site` directory to the hosting web root. After uploading, I opened the public HTTPS address in Chrome. The page loaded successfully without a certificate warning. This confirmed that the website was publicly available.
 
-After deployment, I checked the main website features. The English, Russian and Kazakh language options work, and the page content changes when a different language is selected. I also checked the mobile layout using Chrome developer tools. The layout adapts to a smaller screen and the main content remains usable. No red errors appeared in the browser console during my check. The Network tab still needs a final review to confirm that the CSS and JavaScript files load successfully.
+After deployment, I checked the main website features. The English, Russian and Kazakh language options work, and the page content changes when a different language is selected. I also checked the responsive layout at a smaller screen width. The layout adapts to the smaller screen and the main content remains usable. In the browser Network tab, both the CSS and JavaScript files returned HTTP 200, confirming that these assets loaded successfully. The browser Console was not included in the final verification.
 
-The project helped me understand that website development involves more than writing code. First, requirements define the purpose and expected features. Then, a sitemap and wireframes help organize the content before implementation. Separating HTML, CSS and JavaScript made the project easier to understand and maintain. I also learned that responsive design is important because visitors may use different devices and screen sizes.
+The project helped me understand that website development involves more than writing code. Requirements define the purpose and expected features. A sitemap and wireframes help organize the content before implementation. Separating HTML, CSS and JavaScript made the project easier to understand and maintain. I also learned that responsive design is important because visitors may use different devices and screen sizes.
 
-One important part of this project was multilingual support. I had to provide the same main information in three languages, including navigation, descriptions and section content. Using separate translation dictionaries made it easier to organize and update the text. I also tested the language selector to make sure that it changes the visible content correctly.
+Multilingual support was an important part of the project. I had to provide the same main information in three languages, including navigation, descriptions and section content. Using separate translation dictionaries made it easier to organize and update the text. I tested the language selector to make sure that it changes the visible content correctly.
 
-Testing was another important stage. Automated tests helped check the website structure, language options, responsive styles and important features. All 31 automated tests passed. However, automated tests cannot fully evaluate the visual appearance or translation quality. Manual browser checks are still necessary. I also reviewed the website files for patterns related to private information and found no matches.
+Testing was another important stage. Automated tests helped check the website structure, language options, responsive styles and important features. All 31 automated tests passed. However, automated tests cannot fully evaluate visual appearance or translation quality. Manual browser checks are still necessary. I also searched the website files for patterns related to private information and found no matches.
 
-AI assistance helped me organize the project, prepare code and suggest improvements. However, I did not treat generated suggestions as automatically correct. I reviewed the result, ran tests and checked the website manually. This helped me understand that the developer remains responsible for the final product.
+AI assistance helped me organize the project, prepare code and suggest improvements. However, I did not treat generated suggestions as automatically correct. I reviewed the result, ran tests and checked the website manually. This showed me that the developer remains responsible for the final product.
 
-The project gave me practical experience with the full development process: requirements, design, coding, testing, review and deployment. Some final verification tasks, including checking network requests and running the instructor's validators, remain necessary before submission.
+Overall, this project gave me practical experience with the development process: requirements, design, coding, testing, review and deployment. I learned how these stages are connected and why evidence is important. The website is published and its main features have been checked. The instructor-provided validation scripts were not available in the repository, so those checks remain outside the completed verification.
 ## 9. Launch record
 
 - Hosting: InfinityFree (free tier)
@@ -90,11 +90,18 @@ The project gave me practical experience with the full development process: requ
 - Deployment date: 2026-12-12
 - HTTPS verified: YES — opened successfully in Chrome without a certificate warning
 - Languages: Kazakh, Russian and English — manually checked
-- Responsive layout: manually checked using Chrome DevTools
-- Browser console: no red errors observed
+- Responsive layout: manually checked at a smaller screen width
+- CSS asset: PASSED — HTTP 200 OK
+- JavaScript asset: PASSED — HTTP 200 OK
+- Browser Console: NOT VERIFIED
 - Automated tests: 31 passed
-- Network checks: PENDING — verify CSS and JavaScript requests in the Network tab
-- Instructor checker: PENDING — checker files were not available in the repository
+- Instructor checker: PENDING — checker file was not available in the repository
+- Submission validator: PENDING — validator file was not available in the repository
+- Pull Request: https://github.com/Bekzhan11111/se-practice/pull/2 — OPEN
 ## 10. Final reflection and limitations
 
-This project is a learning portfolio, not a claim of professional experience. The content should be updated only when a project or skill description is accurate. Before submitting, replace all pending deployment fields with verified information, capture genuine screenshots, run the instructor-provided validators, and record any failures honestly. Do not claim that deployment, accessibility, security or mobile checks passed unless they were actually performed.
+This project is a learning portfolio, not a claim of professional experience. The website has been published using free InfinityFree hosting. Its three language options, responsive layout and main features have been checked. The automated test suite passed all 31 tests, and the CSS and JavaScript assets returned HTTP 200.
+
+Some limitations remain. The browser Console was not verified, and the instructor-provided checker and submission validator were not available in the repository. These checks should be completed if the instructor provides the required scripts. The website should also be updated whenever my skills, projects or learning goals change.
+
+The Pull Request is intentionally left open for instructor review.
