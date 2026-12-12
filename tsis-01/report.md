@@ -34,7 +34,14 @@ The work is organized in small checkpoints: CP1 requirements and scope; CP2 site
 
 ## 4. Design and UML
 
-The sitemap and desktop/mobile wireframes are in `design/sitemap.md` and `design/wireframes.md`. Source UML diagrams are `design/use-case.puml` and `design/component.puml`. The design uses a dark technical visual style, high-contrast text, cards, a responsive grid and a small number of accent colors. The layout collapses to one column on mobile.
+The sitemap and desktop/mobile wireframes are in `design/sitemap.md` and `design/wireframes.md`. Source UML diagrams are `design/use-case.puml` and `design/component.puml`. The design uses a dark technical visual style, high-contrast text, cards, a responsive grid and a small number of accent colors. The layout collapses to one column on mobile.  
+### Use Case Diagram
+
+![Use Case Diagram](design/use-case.png)
+
+### Component Diagram
+
+![Component Diagram](design/component.png)
 
 ## 5. Vibe-coded implementation
 
